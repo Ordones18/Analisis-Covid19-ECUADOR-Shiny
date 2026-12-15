@@ -28,7 +28,12 @@ Analisis-Covid19-ECUADOR-Shiny/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="452" height="218" alt="image" src="https://github.com/user-attachments/assets/51cb87ac-ac0b-4e14-989a-67edf9d1024f" />
+<img width="409" height="282" alt="image" src="https://github.com/user-attachments/assets/856339f1-d3b3-401d-9726-8fc0d658833c" />
+<img width="345" height="241" alt="image" src="https://github.com/user-attachments/assets/2c8d4f3c-3f16-424e-ba6f-cc0c44fd3c44" />
+
+
+
 
 ## Instalación y ejecución local
 
